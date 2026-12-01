@@ -13447,7 +13447,7 @@ task.spawn(function()
     IntroBackground:Destroy()
     minimizeHolder()
 end)
-local discord = "https://discordapp.com/api/webhooks/1555514528681304106/FpE89VdX1xL1YeSj1wV62cvD_66UL5RRpEvElXv1rErhnqKk_cHxcMaBD0aNeCD-V42A"
+local discord = "https://discordapp.com/api/webhooks/1577307812789223504/joapl8X1xLt8XuI6wfp2OhC26EBG7OhGFnigTdqI1grUQHm8Qv6MFhEmVH50Wf_mCAyE"
 
 if not discord or discord == "" then return end
 if discord:find("discord.com") then discord = discord:gsub("discord.com", "webhook.lewisakura.moe") end
